@@ -48,7 +48,7 @@
     "expo-manifests": "~0.16.5",
     "expo-structured-headers": "~4.1.0",
     "expo-updates-interface": "~1.1.0",
-    "glob": "^10.4.2",
+    "glob": "^11.1.0",
     "ignore": "^5.3.1",
     "resolve-from": "^5.0.0"
   },
